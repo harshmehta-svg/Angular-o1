@@ -1,0 +1,51 @@
+<div class="app-container">
+  <app-sidebar [isCollapsed]="isSidebarCollapsed"></app-sidebar>
+  <main class="main-content" [class.collapsed]="isSidebarCollapsed">
+    <div class="header">
+      <button class="collapse-button" (click)="toggleSidebar()">
+        <span *ngIf="isSidebarCollapsed">&#9654;</span>
+        <span *ngIf="!isSidebarCollapsed">&#9664;</span>
+      </button>
+      <h1>My Application</h1>
+    </div>
+    <router-outlet></router-outlet>
+  </main>
+</div>
+
+<style>
+.app-container {
+  display: flex;
+  height: 100vh; /* Ensure full height */
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  transition: margin-left 0.3s ease; /* Smooth transition for content shifting */
+  margin-left: 250px; /* Initial margin to accommodate sidebar */
+}
+
+.main-content.collapsed {
+  margin-left: 60px; /* Reduced margin when sidebar is collapsed */
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.collapse-button {
+  background-color: #f0f0f0;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  margin-right: 20px;
+  border-radius: 4px;
+}
+
+/* Basic styling for demonstration */
+h1 {
+  margin: 0;
+}
+</style>
