@@ -1,0 +1,166 @@
+/* src/styles.css */
+
+/* Global styles for the application */
+
+body {
+  font-family: 'Roboto', sans-serif; /* Use a more modern font */
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4; /* Light background for overall feel */
+  color: #333; /* Darker text for better readability */
+}
+
+/* General link styles */
+a {
+  color: #007bff; /* Standard blue for links */
+  text-decoration: none; /* Remove underlines */
+}
+
+a:hover {
+  text-decoration: underline; /* Underline on hover for better UX */
+  color: #0056b3; /* Darker blue on hover */
+}
+
+/* Basic button styles */
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Input field styles */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't affect overall width */
+  width: 100%; /* Make inputs fill their container */
+}
+
+/* Basic container styling */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Styles for the sidebar */
+.sidebar {
+  background-color: #2c3e50; /* Dark background for the sidebar */
+  color: white;
+  width: 250px;
+  height: 100vh;
+  position: fixed; /* Fixed position so it stays in place during scrolling */
+  top: 0;
+  left: 0;
+  overflow-x: hidden; /* Hide horizontal scrollbar */
+  padding-top: 20px;
+  transition: width 0.3s ease; /* Smooth transition for collapse/expand */
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+.sidebar.collapsed {
+  width: 60px; /* Collapsed width */
+}
+
+.sidebar-header {
+  padding: 20px;
+  text-align: center;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  padding: 10px;
+}
+
+.sidebar-menu li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+
+.sidebar-menu li a:hover {
+  background-color: #34495e;
+}
+
+.sidebar-menu li a i {
+  margin-right: 10px; /* Space between icon and text */
+}
+
+.sidebar-collapse-button {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 5px;
+  transition: transform 0.3s ease;
+}
+
+.sidebar-collapse-button:hover {
+  transform: scale(1.1);
+}
+
+/* Content area styles */
+.content {
+  margin-left: 250px; /* Adjust margin based on sidebar width */
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+.content.collapsed {
+  margin-left: 60px; /* Adjust margin when sidebar is collapsed */
+}
+
+/* Responsive design adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    position: static;
+    height: auto;
+  }
+
+  .sidebar.collapsed {
+    width: 100%; /* Ensure it takes full width when collapsed on smaller screens */
+  }
+
+  .content {
+    margin-left: 0;
+  }
+
+  .content.collapsed {
+    margin-left: 0;
+  }
+
+  .sidebar-collapse-button {
+    display: none; /* Hide collapse button on smaller screens */
+  }
+}
