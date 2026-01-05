@@ -1,0 +1,36 @@
+<div class="sidebar" [class.collapsed]="isCollapsed">
+  <div class="sidebar-header">
+    <button class="collapse-button" (click)="toggleSidebar()">
+      <span *ngIf="isCollapsed">&#9654;</span>
+      <span *ngIf="!isCollapsed">&#9664;</span>
+    </button>
+    <div class="logo" *ngIf="!isCollapsed">
+      <span>My App</span>
+    </div>
+  </div>
+
+  <ul class="nav-links">
+    <li class="nav-item" *ngFor="let link of navLinks">
+      <a [routerLink]="link.url" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        <i class="{{ link.icon }}"></i>
+        <span class="link-name" *ngIf="!isCollapsed">{{ link.label }}</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <div class="user-panel" *ngIf="!isCollapsed">
+      <div class="user-image">
+        <img src="assets/images/user.png" alt="User Image">
+      </div>
+      <div class="user-info">
+        <p>John Doe</p>
+        <small>Administrator</small>
+      </div>
+    </div>
+    <button class="logout-button" (click)="logout()">
+      <i class="fas fa-sign-out-alt"></i>
+      <span *ngIf="!isCollapsed">Logout</span>
+    </button>
+  </div>
+</div>
