@@ -1,0 +1,37 @@
+<div class="app-container">
+  <app-sidebar [isCollapsed]="isSidebarCollapsed" (toggleSidebar)="toggleSidebar()"></app-sidebar>
+  <div class="content" [class.collapsed]="isSidebarCollapsed">
+    <router-outlet></router-outlet>
+  </div>
+</div>
+
+<style>
+  .app-container {
+    display: flex;
+    height: 100vh; /* Ensure full height */
+    overflow: hidden; /* Prevent scrollbars */
+  }
+
+  .content {
+    flex: 1; /* Content takes remaining space */
+    padding: 20px;
+    transition: margin-left 0.3s ease; /* Smooth transition for collapse/expand */
+  }
+
+  .content.collapsed {
+    margin-left: 0; /* Adjust margin when sidebar is collapsed */
+  }
+
+  /* Basic styling for demonstration.  Customize as needed. */
+  app-sidebar {
+    width: 250px; /* Default sidebar width */
+    background-color: #f0f0f0;
+    padding: 10px;
+    box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.1);
+    transition: width 0.3s ease; /* Smooth transition for collapse/expand */
+  }
+
+  app-sidebar[isCollapsed="true"] {
+    width: 60px; /* Collapsed sidebar width */
+  }
+</style>

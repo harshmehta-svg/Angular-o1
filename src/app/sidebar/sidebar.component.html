@@ -1,0 +1,21 @@
+<div class="sidebar" [class.collapsed]="isCollapsed">
+  <button class="collapse-button" (click)="toggleSidebar()">
+    <span *ngIf="!isCollapsed">&lt;</span>
+    <span *ngIf="isCollapsed">&gt;</span>
+  </button>
+  <div class="sidebar-header">
+    <img src="assets/images/logo.png" alt="Logo" class="logo" *ngIf="!isCollapsed">
+    <span class="app-name" *ngIf="!isCollapsed">My Application</span>
+  </div>
+  <ul class="nav-list">
+    <li class="nav-item" *ngFor="let item of navItems">
+      <a [routerLink]="item.route" routerLinkActive="active" class="nav-link">
+        <i class="{{ item.icon }}"></i>
+        <span class="nav-text" *ngIf="!isCollapsed">{{ item.label }}</span>
+      </a>
+    </li>
+  </ul>
+  <div class="sidebar-footer" *ngIf="!isCollapsed">
+    <p>&copy; {{ currentYear }} My Company</p>
+  </div>
+</div>
