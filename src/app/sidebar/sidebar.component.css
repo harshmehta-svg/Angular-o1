@@ -1,0 +1,116 @@
+.sidebar {
+  width: 250px; /* Increased width for better readability */
+  background-color: #343a40; /* Dark background for a modern look */
+  height: 100vh;
+  transition: width 0.3s ease;
+  color: #fff; /* White text for contrast */
+  overflow-x: hidden; /* Hide horizontal scrollbar */
+  position: fixed; /* Fixed position to stay in place during scrolling */
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+.sidebar.collapsed {
+  width: 60px; /* Reduced width when collapsed */
+}
+
+.sidebar-content {
+  padding: 20px; /* Increased padding for better spacing */
+}
+
+.sidebar-header {
+  padding: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border */
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-nav-item {
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.sidebar-nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1); /* Slightly lighter background on hover */
+}
+
+.sidebar-nav-item a {
+  color: #fff;
+  text-decoration: none;
+  display: block; /* Make the entire area clickable */
+}
+
+.sidebar-footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border */
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+.collapse-button {
+  position: absolute;
+  top: 10px;
+  right: -20px; /* Adjust position to be slightly outside the sidebar */
+  width: 40px;
+  height: 40px;
+  background-color: #343a40;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: right 0.3s ease;
+  outline: none; /* Remove default focus outline */
+}
+
+.sidebar.collapsed .collapse-button {
+  right: -10px; /* Adjust position when collapsed */
+}
+
+.collapse-button:hover {
+  background-color: #495057; /* Darker background on hover */
+}
+
+.collapse-button i {
+  font-size: 1.2rem;
+}
+
+/* Style for icons (assuming Font Awesome or similar) */
+.sidebar-nav-item i {
+  margin-right: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 0; /* Hide sidebar on smaller screens by default */
+    overflow-x: hidden;
+  }
+
+  .sidebar.collapsed {
+    width: 60px; /* Show collapsed sidebar on smaller screens */
+  }
+
+  .collapse-button {
+    right: 10px; /* Adjust position on smaller screens */
+  }
+
+  .sidebar.collapsed .collapse-button {
+    right: 10px; /* Adjust position when collapsed */
+  }
+}

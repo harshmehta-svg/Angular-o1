@@ -1,0 +1,57 @@
+<div class="app-container">
+  <app-sidebar [isCollapsed]="isSidebarCollapsed"></app-sidebar>
+  <div class="app-content" [class.collapsed]="isSidebarCollapsed">
+    <div class="content-header">
+      <button class="collapse-button" (click)="toggleSidebar()">
+        <i class="fas" [ngClass]="{'fa-chevron-left': !isSidebarCollapsed, 'fa-chevron-right': isSidebarCollapsed}"></i>
+      </button>
+      <h1>My Application</h1>
+    </div>
+    <div class="content-body">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
+
+<style>
+  .app-container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden; /* Prevent overall scrolling, sidebar handles its own */
+  }
+
+  .app-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.3s ease; /* Smooth transition for content shift */
+    margin-left: 250px; /* Initial width of the sidebar */
+  }
+
+  .app-content.collapsed {
+    margin-left: 60px; /* Collapsed sidebar width */
+  }
+
+  .content-header {
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+  }
+
+  .collapse-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    margin-right: 10px;
+    padding: 0;
+  }
+
+  .content-body {
+    padding: 20px;
+    overflow-y: auto; /* Enable scrolling within the content area */
+    height: calc(100vh - 60px); /* Adjust height based on header height */
+  }
+</style>
