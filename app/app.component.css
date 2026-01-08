@@ -1,0 +1,65 @@
+.container {
+  display: flex;
+  height: 100vh; /* Ensure the container takes up the full viewport height */
+}
+
+.sidebar {
+  flex: 0 0 250px; /* Fixed width for the sidebar */
+  background-color: #f0f0f0;
+  padding: 20px;
+  box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.1);
+  transition: width 0.3s ease; /* Smooth transition for collapsing */
+  overflow: hidden; /* Hide content when collapsed */
+}
+
+.sidebar.collapsed {
+  width: 60px; /* Collapsed width */
+}
+
+.sidebar-toggle-button {
+  background-color: #ddd;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.sidebar-toggle-button:hover {
+  background-color: #ccc;
+}
+
+.main-content {
+  flex: 1; /* Takes up remaining space */
+  padding: 20px;
+  overflow: auto; /* Allows scrolling if content overflows */
+}
+
+/* Style adjustments for collapsed sidebar content */
+.sidebar.collapsed .sidebar-label {
+  display: none;
+}
+
+.sidebar.collapsed .sidebar-toggle-button {
+  text-align: center; /* Center the toggle button icon when collapsed */
+}
+
+/* Optional: Style for the toggle button icon */
+.sidebar-toggle-button i {
+  font-size: 1.2em;
+}
+
+/* Optional: Style for sidebar links */
+.sidebar a {
+  display: block;
+  padding: 8px 0;
+  text-decoration: none;
+  color: #333;
+}
+
+.sidebar a:hover {
+  color: #007bff;
+}
