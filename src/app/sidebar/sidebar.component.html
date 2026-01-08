@@ -1,0 +1,42 @@
+<div class="sidebar" [class.collapsed]="isCollapsed">
+  <button class="collapse-button" (click)="toggleSidebar()">
+    <span *ngIf="!isCollapsed">&#9776;</span>
+    <span *ngIf="isCollapsed">&#9776;</span>
+  </button>
+
+  <div class="sidebar-header">
+    <img src="assets/images/logo.png" alt="Logo" class="logo" *ngIf="!isCollapsed">
+    <span class="app-name" *ngIf="!isCollapsed">My App</span>
+  </div>
+
+  <ul class="menu-items">
+    <li class="menu-item" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      <a routerLink="/">
+        <i class="fas fa-home"></i>
+        <span *ngIf="!isCollapsed">Home</span>
+      </a>
+    </li>
+    <li class="menu-item" routerLinkActive="active">
+      <a routerLink="/dashboard">
+        <i class="fas fa-tachometer-alt"></i>
+        <span *ngIf="!isCollapsed">Dashboard</span>
+      </a>
+    </li>
+    <li class="menu-item" routerLinkActive="active">
+      <a routerLink="/settings">
+        <i class="fas fa-cog"></i>
+        <span *ngIf="!isCollapsed">Settings</span>
+      </a>
+    </li>
+    <li class="menu-item" routerLinkActive="active">
+      <a routerLink="/profile">
+        <i class="fas fa-user"></i>
+        <span *ngIf="!isCollapsed">Profile</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="footer" *ngIf="!isCollapsed">
+    <p>&copy; {{ currentYear }} My Company</p>
+  </div>
+</div>
