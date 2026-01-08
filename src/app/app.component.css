@@ -1,0 +1,79 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden; /* Prevent scrollbars */
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #f0f0f0;
+  border-right: 1px solid #ccc;
+  transition: width 0.3s ease-in-out; /* Smooth transition for collapse/expand */
+  overflow: hidden; /* Hide content when collapsed */
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+}
+
+.sidebar.collapsed {
+  width: 60px; /* Collapsed width */
+}
+
+.sidebar-content {
+  padding: 16px;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid #ccc;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 1.2em;
+}
+
+.collapse-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2em;
+  padding: 0;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 16px;
+  overflow-y: auto; /* Allow scrolling in the main content area */
+}
+
+/* Optional: Style the collapse button icon */
+.collapse-button i {
+  transition: transform 0.3s ease-in-out;
+}
+
+.sidebar.collapsed .collapse-button i {
+  transform: rotate(180deg); /* Rotate the icon when collapsed */
+}
+
+/* Optional: Style the sidebar links */
+.sidebar-content a {
+  display: block;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #333;
+}
+
+.sidebar-content a:hover {
+  background-color: #ddd;
+}
+
+/* Hide text in collapsed sidebar */
+.sidebar.collapsed .sidebar-content a span {
+  display: none;
+}
+
+.sidebar.collapsed .sidebar-header h3 {
+  display: none;
+}
