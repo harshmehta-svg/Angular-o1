@@ -1,0 +1,56 @@
+<div class="app-container">
+  <app-sidebar class="app-sidebar"></app-sidebar>
+  <div class="app-content">
+    <header class="app-header">
+      <!-- Header content, e.g., title, user info -->
+      <h1>My Application</h1>
+    </header>
+    <main class="app-main">
+      <router-outlet></router-outlet>
+    </main>
+    <footer class="app-footer">
+      <!-- Footer content, e.g., copyright info -->
+      <p>&copy; 2024 My Company</p>
+    </footer>
+  </div>
+</div>
+
+<style>
+  .app-container {
+    display: flex;
+    height: 100vh; /* Full viewport height */
+  }
+
+  .app-sidebar {
+    width: 250px; /* Adjust sidebar width as needed */
+    background-color: #f0f0f0; /* Sidebar background color */
+    padding: 20px;
+    box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    z-index: 1; /* Ensure sidebar is above other content */
+    flex-shrink: 0; /* Prevent sidebar from shrinking */
+  }
+
+  .app-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Content takes up remaining space */
+  }
+
+  .app-header {
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.05);
+  }
+
+  .app-main {
+    padding: 20px;
+    flex-grow: 1; /* Main content expands to fill available space */
+    overflow-y: auto; /* Enable scrolling if content overflows */
+  }
+
+  .app-footer {
+    background-color: #eee;
+    padding: 10px 20px;
+    text-align: center;
+  }
+</style>
