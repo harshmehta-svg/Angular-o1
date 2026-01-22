@@ -1,0 +1,53 @@
+.sidebar {
+  width: 200px;
+  height: 100vh; /* Make the sidebar take up the full height of the viewport */
+  background-color: #f0f0f0;
+  padding: 20px;
+  position: fixed; /* Keep the sidebar fixed on the side */
+  top: 0;
+  left: 0;
+  overflow-x: hidden; /* Disable horizontal scroll */
+  box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+.sidebar button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  margin-bottom: 10px; /* Add spacing between buttons */
+  width: 100%; /* Make the button take up the full width of the sidebar */
+  text-align: center; /* Center the text within the button */
+  transition: background-color 0.3s ease; /* Add a smooth transition effect */
+}
+
+.sidebar button:hover {
+  background-color: #367c39; /* Darken the button on hover */
+}
+
+/* Add more styles for other sidebar elements as needed */
+
+/* Example for a sidebar header */
+.sidebar h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Example for sidebar links */
+.sidebar a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.sidebar a:hover {
+  background-color: #ddd;
+}
