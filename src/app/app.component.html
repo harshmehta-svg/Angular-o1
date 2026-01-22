@@ -1,0 +1,46 @@
+<div class="app-container">
+  <aside class="sidebar">
+    <button class="sidebar-button" routerLink="/">Home</button>
+  </aside>
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
+
+<style>
+  .app-container {
+    display: flex;
+    height: 100vh; /* Adjust as needed */
+  }
+
+  .sidebar {
+    width: 200px; /* Adjust as needed */
+    background-color: #f0f0f0; /* Adjust as needed */
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .sidebar-button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #007bff; /* Adjust as needed */
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .sidebar-button:hover {
+    background-color: #0056b3; /* Adjust as needed */
+  }
+
+  .content {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+</style>
