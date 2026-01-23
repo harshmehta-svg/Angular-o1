@@ -1,0 +1,81 @@
+.sidebar {
+  width: 250px; /* Increased width for better readability */
+  background-color: #333; /* Dark background for a modern look */
+  color: #fff; /* White text for contrast */
+  padding: 20px;
+  height: 100vh; /* Full height of the viewport */
+  position: fixed; /* Fixed position to stay in place during scrolling */
+  top: 0;
+  left: 0;
+  overflow-y: auto; /* Enable vertical scrolling if content overflows */
+  box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 15px; /* Increased spacing between list items */
+}
+
+.sidebar a {
+  color: #ddd; /* Light gray color for links */
+  text-decoration: none;
+  display: block; /* Make the entire list item clickable */
+  padding: 10px 15px;
+  border-radius: 5px; /* Rounded corners for a softer look */
+  transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.sidebar a:hover {
+  background-color: #555; /* Darker background on hover */
+  color: #fff; /* White text on hover */
+}
+
+.sidebar .active {
+  background-color: #007bff; /* Highlight the active link */
+  color: #fff;
+}
+
+.sidebar h2 {
+  color: #fff;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.5em;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: static; /* Remove fixed positioning on smaller screens */
+    overflow-y: visible; /* Disable vertical scrolling */
+    box-shadow: none; /* Remove shadow */
+    padding: 10px;
+  }
+
+  .sidebar ul {
+    display: flex;
+    overflow-x: auto; /* Enable horizontal scrolling for menu items */
+    white-space: nowrap; /* Prevent wrapping of menu items */
+  }
+
+  .sidebar li {
+    margin-right: 10px;
+    margin-bottom: 0;
+  }
+
+  .sidebar a {
+    padding: 8px 12px;
+  }
+
+  .sidebar h2 {
+    text-align: left;
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,68 @@
+<div class="app-container">
+  <app-sidebar class="sidebar"></app-sidebar>
+  <div class="main-content">
+    <header class="app-header">
+      <!-- Header content like title, navigation, etc. -->
+      <h1>My Application</h1>
+    </header>
+    <main class="content">
+      <router-outlet></router-outlet>
+    </main>
+    <footer class="app-footer">
+      <!-- Footer content like copyright information -->
+      <p>&copy; 2024 My Company. All rights reserved.</p>
+    </footer>
+  </div>
+</div>
+
+<style>
+  .app-container {
+    display: flex;
+    height: 100vh; /* Full viewport height */
+  }
+
+  .sidebar {
+    width: 250px; /* Adjust sidebar width as needed */
+    background-color: #f0f0f0; /* Light gray background */
+    padding: 20px;
+    box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    z-index: 10; /* Ensure sidebar is above other content */
+  }
+
+  .main-content {
+    flex: 1; /* Take up remaining space */
+    display: flex;
+    flex-direction: column;
+  }
+
+  .app-header {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .content {
+    flex: 1; /* Fill remaining vertical space */
+    padding: 20px;
+    overflow-y: auto; /* Enable scrolling if content overflows */
+  }
+
+  .app-footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .app-container {
+      flex-direction: column; /* Stack sidebar and content vertically */
+    }
+
+    .sidebar {
+      width: 100%; /* Sidebar takes full width on smaller screens */
+      box-shadow: none;
+    }
+  }
+</style>
