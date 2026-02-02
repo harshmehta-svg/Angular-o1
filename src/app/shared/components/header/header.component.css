@@ -1,0 +1,78 @@
+/* src/app/shared/components/header/header.component.css */
+
+/* Global Styles for the Header Component */
+
+/* Base Styles for the Header */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Branding Styles */
+.brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-right: 10px;
+}
+
+/* Navigation Styles */
+.nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Go Home Button Styles */
+.go-home {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.go-home:hover {
+  background: #0056b3;
+}
+
+/* Add Button Styles */
+.add-button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background: #218f3d;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand {
+    margin-bottom: 10px;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .go-home, .add-button {
+    margin-top: 10px;
+  }
+}
