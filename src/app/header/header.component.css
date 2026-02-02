@@ -1,0 +1,39 @@
+/* Styles for the header component */
+
+/* Button styles */
+button {
+  /* Set the background color to a greenish tone */
+  background-color: #4CAF50;
+  /* Set the text color to white */
+  color: #fff;
+  /* Add some padding to the button */
+  padding: 10px 20px;
+  /* Remove the border */
+  border: none;
+  /* Add a slight border radius to give it a rounded corner effect */
+  border-radius: 5px;
+  /* Change the cursor to a pointer to indicate it's a clickable element */
+  cursor: pointer;
+}
+
+/* Hover effect for the button */
+button:hover {
+  /* Darken the background color on hover */
+  background-color: #3e8e41;
+}
+
+/* Active state for the button */
+button:active {
+  /* Lighten the background color when the button is active */
+  background-color: #4CAF50;
+  /* Add a box shadow to give it a pressed effect */
+  box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Focus state for the button */
+button:focus {
+  /* Add a box shadow to highlight the button when it's focused */
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+  /* Add an outline to remove the default focus outline */
+  outline: none;
+}
