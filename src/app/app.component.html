@@ -1,0 +1,22 @@
+<!-- src/app/app.component.html -->
+
+<!-- Header Section with Navigation -->
+<header>
+  <nav>
+    <ul>
+      <!-- Home Button -->
+      <li><button routerLink='/' (click)="navigateToHome()">Home</button></li>
+      <!-- Existing navigation links can be added here -->
+    </ul>
+  </nav>
+</header>
+
+<!-- Main Application Content -->
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<!-- Footer Section (Optional) -->
+<footer>
+  <!-- Footer content can be added here -->
+</footer>
