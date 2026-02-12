@@ -1,0 +1,30 @@
+<!-- src/app/app.component.html -->
+
+<!-- 
+  This is the main application component's HTML template.
+  It serves as the entry point for the Angular application.
+-->
+
+<!-- Assuming a basic Angular app structure with a sidebar -->
+<nav class="sidebar">
+  <!-- Existing buttons or navigation items -->
+  <button>Dashboard</button>
+  <button>Settings</button>
+  <!-- New button added as per the requirement -->
+  <button (click)="navigateToVHome()">V-Home</button>
+</nav>
+
+<!-- Main content area -->
+<main class="content">
+  <!-- Routed components will be rendered here -->
+  <router-outlet></router-outlet>
+</main>
+
+<!-- 
+  The following script tag is necessary if you're directly 
+  manipulating the DOM or adding event listeners in the component 
+  class that affects this template. However, for a standard Angular 
+  application, it's more common to handle such logic within the 
+  component class (app.component.ts).
+-->
+<script src="app.component.js" defer></script>
