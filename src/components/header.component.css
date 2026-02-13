@@ -1,0 +1,25 @@
+/* src/components/header.component.css */
+
+/* Define styles for the 'V-Home' button */
+.v-home-button {
+  background-color: #4CAF50; /* Green background color */
+  color: #fff; /* White text color */
+  padding: 10px 20px; /* Add some padding for better spacing */
+  border: none; /* Remove default button border */
+  border-radius: 5px; /* Add a slight rounded corner effect */
+  cursor: pointer; /* Change cursor to a pointing hand on hover */
+  font-size: 16px; /* Set font size for better readability */
+  font-weight: bold; /* Make the button text bold */
+  transition: background-color 0.3s ease-in-out; /* Add a smooth transition effect on hover */
+}
+
+.v-home-button:hover {
+  background-color: #3e8e41; /* Darker green on hover */
+}
+
+/* Optional: Add media query for responsive design */
+/* @media (max-width: 768px) {
+  .v-home-button {
+    padding: 8px 16px; /* Adjust padding for smaller screens */
+  }
+} */
