@@ -1,0 +1,82 @@
+<div class="container">
+  <header class="header">
+    <nav class="navbar">
+      <a class="navbar-brand" href="#">My App</a>
+      <div class="navbar-menu">
+        <button class="navbar-button">Home</button>
+        <button class="navbar-button">About</button>
+        <button class="navbar-button">Services</button>
+        <button class="navbar-button">Contact</button>
+        <button class="navbar-button">Home-v</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 My App. All rights reserved.</p>
+  </footer>
+</div>
+
+<style>
+  /* Basic styling for the app */
+  .container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  .header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  .navbar-brand {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+  }
+
+  .navbar-menu {
+    display: flex;
+    gap: 15px;
+  }
+
+  .navbar-button {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .navbar-button:hover {
+    background-color: #777;
+  }
+
+  .main-content {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+  }
+</style>
